@@ -8,8 +8,62 @@
             "spec (aarch64-apple-darwin)": "success", 
             "spec (x86_64-apple-darwin)": "failure"
         }, 
-        "commit": "4ccb6d3991304fd5ca8aa7910c4cfd8f7fdfe285", 
+        "runtime": "0.3.0", 
         "run_number": 2, 
+        "platforms": {
+            "arm64": {
+                "coverage": {
+                    "features": {
+                        "total": 179, 
+                        "covered": 168
+                    }, 
+                    "units": {
+                        "total": 179, 
+                        "covered": 178
+                    }
+                }, 
+                "timings": {
+                    "refuse_wrong_type": 8.4635, 
+                    "refuse_unknown_key": 10.208499999999999, 
+                    "refuse_unknown_wait": 8.332499999999998, 
+                    "refuse_port_out_of_range": 7.955500000000001
+                }
+            }, 
+            "amd64": {
+                "coverage": {
+                    "features": {
+                        "total": 179, 
+                        "covered": 168
+                    }, 
+                    "units": {
+                        "total": 179, 
+                        "covered": 178
+                    }
+                }, 
+                "timings": {
+                    "refuse_wrong_type": 5.975, 
+                    "refuse_unknown_key": 7.797500000000001, 
+                    "refuse_unknown_wait": 6.361, 
+                    "refuse_port_out_of_range": 6.245
+                }
+            }
+        }, 
+        "run_id": 48216375664, 
+        "attempt": 1, 
+        "commit": "4ccb6d3991304fd5ca8aa7910c4cfd8f7fdfe285", 
+        "status": "failure"
+    },
+    {
+        "date": "2026-12-09T10:30:55Z", 
+        "jobs": {
+            "one NeoC version": "success", 
+            "kit (linux/amd64)": "failure", 
+            "kit (linux/arm64)": "failure", 
+            "spec (aarch64-apple-darwin)": "success", 
+            "spec (x86_64-apple-darwin)": "failure"
+        }, 
+        "commit": "f0732a68187c28314fef5ca5004ab60580cd6551", 
+        "run_number": 3, 
         "platforms": {
             "arm64": {
                 "coverage": {
@@ -23,11 +77,12 @@
                     }
                 }, 
                 "timings": {
-                    "refuse_unknown_wait": 8.332499999999998, 
-                    "refuse_unknown_key": 10.208499999999999, 
-                    "refuse_wrong_type": 8.4635, 
-                    "refuse_port_out_of_range": 7.955500000000001
-                }
+                    "refuse_unknown_wait": 8.569999999999999, 
+                    "refuse_unknown_key": 9.585999999999999, 
+                    "refuse_wrong_type": 7.791999999999999, 
+                    "refuse_port_out_of_range": 7.989499999999999
+                }, 
+                "fingerprint": "19c2275727ab700211513493ecf416f13619104c23f60f11808c722bc20a208d"
             }, 
             "amd64": {
                 "coverage": {
@@ -41,16 +96,17 @@
                     }
                 }, 
                 "timings": {
-                    "refuse_unknown_wait": 6.361, 
-                    "refuse_unknown_key": 7.797500000000001, 
-                    "refuse_wrong_type": 5.975, 
-                    "refuse_port_out_of_range": 6.245
-                }
+                    "refuse_unknown_wait": 5.1385, 
+                    "refuse_unknown_key": 5.905, 
+                    "refuse_wrong_type": 4.803, 
+                    "refuse_port_out_of_range": 5.111999999999999
+                }, 
+                "fingerprint": "876c642d41babca1289221ee89949384383b5adf6e8f5d7cbeabc61bf57abcf2"
             }
         }, 
-        "run_id": 48216375664, 
+        "run_id": 48281903485, 
         "status": "failure", 
-        "runtime": "0.3.0", 
+        "runtime": "0.3.1", 
         "attempt": 1
     },
     {
@@ -62,8 +118,8 @@
             "spec (aarch64-apple-darwin)": "success", 
             "spec (x86_64-apple-darwin)": "failure"
         }, 
-        "runtime": "0.3.1", 
-        "run_number": 3, 
+        "runtime": "0.3.2", 
+        "run_number": 4, 
         "platforms": {
             "arm64": {
                 "coverage": {
@@ -77,12 +133,12 @@
                     }
                 }, 
                 "timings": {
-                    "refuse_wrong_type": 7.791999999999999, 
-                    "refuse_unknown_key": 9.585999999999999, 
-                    "refuse_unknown_wait": 8.569999999999999, 
-                    "refuse_port_out_of_range": 7.989499999999999
+                    "refuse_wrong_type": 7.779, 
+                    "refuse_unknown_key": 9.203500000000002, 
+                    "refuse_unknown_wait": 8.531, 
+                    "refuse_port_out_of_range": 7.930499999999999
                 }, 
-                "fingerprint": "19c2275727ab700211513493ecf416f13619104c23f60f11808c722bc20a208d"
+                "fingerprint": "fb5e3880577c5d36512b06c7a28d1ae87ff0d4d4a5bfa391d4d8f2431c069ce8"
             }, 
             "amd64": {
                 "coverage": {
@@ -96,17 +152,17 @@
                     }
                 }, 
                 "timings": {
-                    "refuse_wrong_type": 4.803, 
-                    "refuse_unknown_key": 5.905, 
-                    "refuse_unknown_wait": 5.1385, 
-                    "refuse_port_out_of_range": 5.111999999999999
+                    "refuse_wrong_type": 4.8420000000000005, 
+                    "refuse_unknown_key": 5.965, 
+                    "refuse_unknown_wait": 5.1185, 
+                    "refuse_port_out_of_range": 5.147
                 }, 
-                "fingerprint": "876c642d41babca1289221ee89949384383b5adf6e8f5d7cbeabc61bf57abcf2"
+                "fingerprint": "1e0b53ea76ef7e6c8f017aa9cab1d972716fffd40fcb0ceba9cd4ae3588c7398"
             }
         }, 
-        "run_id": 48281903485, 
-        "date": "2026-12-09T10:30:55Z", 
-        "commit": "f0732a68187c28314fef5ca5004ab60580cd6551", 
+        "run_id": 48291642407, 
+        "date": "2026-12-09T11:27:59Z", 
+        "commit": "c60b8470f75498409e2af0c5391049d93bc85749", 
         "status": "failure"
     },
     {
@@ -116,10 +172,10 @@
             "kit (linux/amd64)": "failure", 
             "kit (linux/arm64)": "failure", 
             "spec (aarch64-apple-darwin)": "success", 
-            "spec (x86_64-apple-darwin)": "failure"
+            "spec (x86_64-apple-darwin)": "success"
         }, 
-        "commit": "c60b8470f75498409e2af0c5391049d93bc85749", 
-        "run_number": 4, 
+        "commit": "d119430ddde96b254ea1a17b4c6a2d375544ea1b", 
+        "run_number": 5, 
         "platforms": {
             "arm64": {
                 "coverage": {
@@ -133,12 +189,12 @@
                     }
                 }, 
                 "timings": {
-                    "refuse_unknown_wait": 8.531, 
-                    "refuse_unknown_key": 9.203500000000002, 
-                    "refuse_wrong_type": 7.779, 
-                    "refuse_port_out_of_range": 7.930499999999999
+                    "refuse_unknown_wait": 8.524000000000001, 
+                    "refuse_unknown_key": 9.368500000000001, 
+                    "refuse_wrong_type": 7.852, 
+                    "refuse_port_out_of_range": 7.983
                 }, 
-                "fingerprint": "fb5e3880577c5d36512b06c7a28d1ae87ff0d4d4a5bfa391d4d8f2431c069ce8"
+                "fingerprint": "2d55e41dff3c2c88d471e3a2055dbb260077d753c150b28bf0c60962b3ed40bd"
             }, 
             "amd64": {
                 "coverage": {
@@ -152,17 +208,17 @@
                     }
                 }, 
                 "timings": {
-                    "refuse_unknown_wait": 5.1185, 
-                    "refuse_unknown_key": 5.965, 
-                    "refuse_wrong_type": 4.8420000000000005, 
-                    "refuse_port_out_of_range": 5.147
+                    "refuse_unknown_wait": 6.9205, 
+                    "refuse_unknown_key": 8.2945, 
+                    "refuse_wrong_type": 6.569999999999999, 
+                    "refuse_port_out_of_range": 6.9110000000000005
                 }, 
-                "fingerprint": "1e0b53ea76ef7e6c8f017aa9cab1d972716fffd40fcb0ceba9cd4ae3588c7398"
+                "fingerprint": "05212ad17b4c45b68972c73f8abaa097310bea8d1df4f67862888b855b6daabe"
             }
         }, 
-        "run_id": 48291642407, 
+        "run_id": 48409519423, 
         "status": "failure", 
-        "runtime": "0.3.2", 
-        "date": "2026-12-09T11:27:59Z"
+        "runtime": "0.3.3", 
+        "date": "2026-12-09T21:28:27Z"
     }
 ]
