@@ -1,0 +1,18 @@
+# The module kit's view of testcontainers_modules: benched under neoc. Paths are relative to this file.
+#
+# What is benched is what the module does on its own, without a Docker daemon: refusing a table `generic` cannot
+# take. There is no library that does a container's lifecycle on Lute or OpenResty to measure it against, so the
+# reference below offers no operation: the bench reports each as "not provided" and compares nothing (see the README,
+# "Performance").
+
+[module]
+name = "testcontainers_modules"   # the require and grant name
+path = ".."                       # its cargo project
+
+[bench]                 # bench.lua, 8 trials (the kit's defaults)
+max_ratio = 1.5         # fail: more than 50% slower than the reference
+warn_ratio = 1.1        # warn: more than 10% slower
+
+[[reference]]
+name = "lute-none"
+kind = "lute"          # bench.lute.luau on the pinned Lute release (LUTE): it offers no operation
