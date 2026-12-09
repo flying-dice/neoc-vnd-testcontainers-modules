@@ -1,18 +1,5 @@
 # testcontainers_modules for neoc
 
-[![Live CI status](https://github.com/flying-dice/neoc-vnd-testcontainers-modules/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/flying-dice/neoc-vnd-testcontainers-modules/actions/workflows/ci.yml)
-
-<a href="https://github.com/flying-dice/neoc-vnd-testcontainers-modules/actions/workflows/ci.yml">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flying-dice/neoc-vnd-testcontainers-modules/metrics/dashboard.dark.svg">
-    <img alt="Module health dashboard: feature and unit coverage, platform validation and benchmark history. See CI for details." src="https://raw.githubusercontent.com/flying-dice/neoc-vnd-testcontainers-modules/metrics/dashboard.light.svg" width="420">
-  </picture>
-</a>
-
-This repository serves the dashboard from its dedicated `metrics` branch, rendered by the pinned NeoC metrics reporter
-from the actual hosted CI snapshots. The shared native-module CI workflow updates it after each push or manual run on
-`main`; a measurement that CI could not collect is shown as unavailable. The CI badge above is live.
-
 Disposable backing services in Docker, as a native [NeoC](https://github.com/flying-dice/neoc) module: `mysql()`,
 `postgres()` and `generic(spec)` start a container, give back where it is, and `stop()` removes it. Scripts and tests use
 this instead of depending on a server someone installed. It is the `vnd:testcontainers_modules` module of earlier NeoC
@@ -123,7 +110,7 @@ Nothing is unpacked unless both downloads succeed and `shasum` prints `OK`. Alia
 `require("@testcontainers_modules")`, and grant it by its library name, in the project's `neoc.json`
 (`{ "allow": ["testcontainers_modules"] }`) or on the command line: `neoc run --allow testcontainers_modules main.luau`.
 Don't commit `native/`. Native modules aren't supported on Windows.
-[NeoC's native-modules guide for v0.3.2](https://github.com/flying-dice/neoc/blob/v0.3.2/_docs/native-modules/neoc.md)
+[NeoC's native-modules guide for v0.3.3](https://github.com/flying-dice/neoc/blob/v0.3.3/_docs/native-modules/neoc.md)
 has the rest.
 
 The archive's declarations, now at `native/types/testcontainers_modules.d.luau`, declare `require("testcontainers_modules")`
@@ -169,7 +156,7 @@ Every check runs in the neoc module kit, the image of the NeoC version this modu
 root. It builds what it tests and writes reports to `bench/out/`:
 
 ```sh
-kit() { docker run --rm -v "$PWD:/work" -v neoc-kit-cache:/cache ghcr.io/flying-dice/neoc-module-kit:0.3.2 "$@"; }
+kit() { docker run --rm -v "$PWD:/work" -v neoc-kit-cache:/cache ghcr.io/flying-dice/neoc-module-kit:0.3.3 "$@"; }
 kit doctor --strict             # the pins and the DRY rules, as CI checks them; builds nothing
 kit spec                        # the module's timings, then every feature against the built library
 kit spec --coverage --no-bench  # feature coverage of src/ lines, through the features alone
@@ -197,7 +184,7 @@ stand alone, with no ratio.
 
 ## Releasing
 
-CI (`.github/workflows/ci.yml`) runs NeoC's shared native-module workflow at NeoC v0.3.2; `release.yml` is its release
+CI (`.github/workflows/ci.yml`) runs NeoC's shared native-module workflow at NeoC v0.3.3; `release.yml` is its release
 workflow. Releases of this repository that already exist, with their assets, stay as they are. To release this port:
 
 1. Check the existing tags (`gh release list`, `git ls-remote --tags origin`) and set `version` in `Cargo.toml` to one not
@@ -210,9 +197,9 @@ workflow. Releases of this repository that already exist, with their assets, sta
 
 ## NeoC version
 
-This module builds against NeoC v0.3.2, pinned where the kit refuses to see them differ: `neoc-module` and
-`neoc-module-spec` in `Cargo.toml` (`tag = "v0.3.2"`, locked in `Cargo.lock`), `ci.yml` and `release.yml`
-(`@v0.3.2` with `neoc: 0.3.2`) and the kit image (`:0.3.2`, above). To move to a newer NeoC, change all of them together,
+This module builds against NeoC v0.3.3, pinned where the kit refuses to see them differ: `neoc-module` and
+`neoc-module-spec` in `Cargo.toml` (`tag = "v0.3.3"`, locked in `Cargo.lock`), `ci.yml` and `release.yml`
+(`@v0.3.3` with `neoc: 0.3.3`) and the kit image (`:0.3.3`, above). To move to a newer NeoC, change all of them together,
 run `cargo update -p neoc-module -p neoc-module-spec`, regenerate the declarations and run every check.
 
 ## Licence
