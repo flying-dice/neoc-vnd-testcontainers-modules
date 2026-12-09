@@ -7,8 +7,8 @@
         "spec (aarch64-apple-darwin)": "success", 
         "spec (x86_64-apple-darwin)": "failure"
     }, 
-    "commit": "f0732a68187c28314fef5ca5004ab60580cd6551", 
-    "run_number": 3, 
+    "commit": "c60b8470f75498409e2af0c5391049d93bc85749", 
+    "run_number": 4, 
     "platforms": {
         "arm64": {
             "coverage": {
@@ -22,12 +22,12 @@
                 }
             }, 
             "timings": {
-                "refuse_unknown_wait": 8.569999999999999, 
-                "refuse_unknown_key": 9.585999999999999, 
-                "refuse_wrong_type": 7.791999999999999, 
-                "refuse_port_out_of_range": 7.989499999999999
+                "refuse_unknown_wait": 8.531, 
+                "refuse_unknown_key": 9.203500000000002, 
+                "refuse_wrong_type": 7.779, 
+                "refuse_port_out_of_range": 7.930499999999999
             }, 
-            "fingerprint": "19c2275727ab700211513493ecf416f13619104c23f60f11808c722bc20a208d"
+            "fingerprint": "fb5e3880577c5d36512b06c7a28d1ae87ff0d4d4a5bfa391d4d8f2431c069ce8"
         }, 
         "amd64": {
             "coverage": {
@@ -41,16 +41,16 @@
                 }
             }, 
             "timings": {
-                "refuse_unknown_wait": 5.1385, 
-                "refuse_unknown_key": 5.905, 
-                "refuse_wrong_type": 4.803, 
-                "refuse_port_out_of_range": 5.111999999999999
+                "refuse_unknown_wait": 5.1185, 
+                "refuse_unknown_key": 5.965, 
+                "refuse_wrong_type": 4.8420000000000005, 
+                "refuse_port_out_of_range": 5.147
             }, 
-            "fingerprint": "876c642d41babca1289221ee89949384383b5adf6e8f5d7cbeabc61bf57abcf2"
+            "fingerprint": "1e0b53ea76ef7e6c8f017aa9cab1d972716fffd40fcb0ceba9cd4ae3588c7398"
         }
     }, 
-    "run_id": 48281903485, 
+    "run_id": 48291642407, 
     "status": "failure", 
-    "runtime": "0.3.1", 
-    "date": "2026-12-09T10:30:55Z"
+    "runtime": "0.3.2", 
+    "date": "2026-12-09T11:27:59Z"
 }
